@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "AI Life Helper",
+    "slug": "ai-life-helper",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"]
+  }
+}
